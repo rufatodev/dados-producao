@@ -1,12 +1,12 @@
 {
   "data_producao": "2026-12-01",
-  "ultima_atualizacao": "2026-12-01 10:25:33",
-  "qtd_total": 1304,
-  "tonelada_bruta_total": 34.70
+  "ultima_atualizacao": "2026-12-01 10:35:30",
+  "qtd_total": 1314,
+  "tonelada_bruta_total": 34.80
   "qtd_dormitorio": 428,
   "tonelada_bruta_dormitorio": 26.63
   "qtd_sala": 789,
   "tonelada_bruta_sala": 7.12
-  "qtd_estofado": 87,
-  "tonelada_bruta_estofado": 0.94
+  "qtd_estofado": 97,
+  "tonelada_bruta_estofado": 1.05
 }
