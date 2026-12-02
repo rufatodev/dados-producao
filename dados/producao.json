@@ -1,6 +1,6 @@
 {
   "data_producao": "2026-12-01",
-  "ultima_atualizacao": "2026-12-02 12:35:34",
+  "ultima_atualizacao": "2026-12-02 12:45:30",
   "qtd_total": 5129,
   "tonelada_bruta_total": 126.25
   "qtd_dormitorio": 2176,
@@ -12,11 +12,11 @@
 }
 {
   "data_producao": "2026-12-02",
-  "ultima_atualizacao": "2026-12-02 12:35:34",
-  "qtd_total": 2418,
-  "tonelada_bruta_total": 72.83
-  "qtd_dormitorio": 1714,
-  "tonelada_bruta_dormitorio": 63.16
+  "ultima_atualizacao": "2026-12-02 12:45:30",
+  "qtd_total": 2474,
+  "tonelada_bruta_total": 74.85
+  "qtd_dormitorio": 1770,
+  "tonelada_bruta_dormitorio": 65.18
   "qtd_sala": 440,
   "tonelada_bruta_sala": 6.88
   "qtd_estofado": 264,
